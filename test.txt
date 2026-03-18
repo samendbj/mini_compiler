@@ -1,0 +1,16 @@
+
+x = 10;
+y = 3;
+print(x + y);
+
+if (x > y) {
+    print(1);
+} else {
+    print(0);
+}
+
+i = 1;
+while (i <= 5) {
+    print(i);
+    i = i + 1;
+}
